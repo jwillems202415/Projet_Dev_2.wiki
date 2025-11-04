@@ -1,5 +1,11 @@
 # Cahier des charges – Projet Python
 
+Rappel ; Pour clone le wiki en local :
+
+```shell
+git clone git@github.com:jwillems202415/Projet_Dev_2.wiki.git
+```
+
 ## 1. Contexte et définition du problème
 
 *Décrire le client ou l'utilisateur, son activité, le problème à résoudre et l'environnement du projet.*

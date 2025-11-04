@@ -14,8 +14,6 @@ Pour résumer, le système actuel laisse aux employés la possibilité de prendr
 
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
 
-
-
 ## 3. Périmètre et limites
 
 *Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
@@ -25,6 +23,38 @@ Pour résumer, le système actuel laisse aux employés la possibilité de prendr
 *Lister les fonctions principales (obligatoires) et secondaires (optionnelles).  
 Pour chaque fonction, décrire brièvement l'utilisateur concerné et le résultat attendu.  
 Si pertinent, des maquettes peuvent aider.*
+
+**Fonctionnalités basiques**
+
+- Ajouter une réservation avec les infos suivantes :
+  
+  - Nom complet (famille + prénom) ;
+  
+  - Enfants (pour chaises hautes) ;
+  
+  - Heures ;
+  
+  - Jour ;
+  
+  - Nombre de convives ;
+  
+  - Tablé éventuellement convoitée ;
+  
+  - Commentaire éventuel.
+
+- Supprimer une réservation ;
+
+- Prise en compte des allergies alimentaires d'un des convives.
+
+**Fonctionnalités avancées**
+
+- Prendre en compte les horaires d'ouverture du restaurant (jours et heures) ;
+
+- Tenir compte des tables déjà occupées ;
+
+- Y a-t-il encore des chaises pour enfants ;
+
+- 
 
 ## 5. Contraintes techniques et autres
 

@@ -1,14 +1,20 @@
 # Cahier des charges – Projet Python
 
-*Voici une proposition de template à compléter pour le cahier des charges. Vous pouvez l'adapter.*
-
 ## 1. Contexte et définition du problème
 
 *Décrire le client ou l'utilisateur, son activité, le problème à résoudre et l'environnement du projet.*
 
+Chef Gaston Gourmet est le fondateur et chef étoilé du restaurant « La Bonne Fourchette ».
+
+Actuellement, les réservations pour ce restaurant sont gérées avec le téléphone ainsi qu'un carnet en cuir, à l'ancienne. Ce système présente cependant de limites qui impactent le bon fonctionnement du restaurant. Le carnet vieillit, perd des pages, les employés manquent parfois de rigueur et discipline en omettant de noter un nom de famille à un client qui réserve, donc il est déjà arrivé que deux réservations soient faites au même nom pour une seule table ou d'autres accidents de ce genre.
+
+Pour résumer, le système actuel laisse aux employés la possibilité de prendre des raccourcis lors de l'enregistrement d'une réservation qui peuvent parfois créer des problèmes.
+
 ## 2. Objectifs du projet
 
 *Lister les objectifs principaux et secondaires, ainsi que les bénéfices attendus.*
+
+
 
 ## 3. Périmètre et limites
 
@@ -43,7 +49,5 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 *Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
 
 ## 10. Annexes
-
-
 
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*

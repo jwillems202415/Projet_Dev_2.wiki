@@ -24,6 +24,23 @@ Pour résumer, le système actuel laisse aux employés la possibilité de prendr
 
 *Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
 
+Les seuls utilisateurs de ce projet seraient le chef lui-même (donc le client) ainsi que les serveurs de son restaurant, soit toute personne prenant en charge la réservation d'une table par un client.
+
+Le projet restera exclusivement dans le restaurant « La Bonne Fourchette ». Effectivement, puisque le système prendra notamment en compte le nombre de tables du restaurant ainsi que ses horaires d'ouverture, il ne pourra pas être exporté et utilisé dans un autre restaurant puisque ces paramètres ne seront pas applicables. Le projet pourrait dans un avenir prochain utiliser des paramètres variables, qui seraient spécifiés par son utilisateur, mais dans un premier temps, nous comptons utiliser des constantes propres au restaurante « La Bonne Fourchette ».
+
+Le système vise donc à enregistrer les réservations faites pour les tables du restaurant. Les cibles seront donc :
+
+| Cible                               | Justification                                                                                                                                                                                            |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Tables                              | L'application doit tenir compte du nombre de tables occupées et disponibles du restaurant pour pouvoir donner suite ou non à une réservation.                                                            |
+| Convives                            | Le système doit aussi prendre en compte le nombre de convives pour pouvoir déterminer quelles tables ont suffisamment de chaises/places pour pouvoir accueillier tout le monde.                          |
+| Enfants                             | Le restaurant dispose d'un nombre limité de chaises hautes. Il faut prendre cette donnée en compte.                                                                                                      |
+| Préférences                         | Le système devrait stocker pour chaque client une éventuelle préférence de table.                                                                                                                        |
+| Occasions spéciales                 | Si une réservation est faite pour une occasion particulière qui implique une modification du service (comme une demande en mariage, un anniversaire etc.), il faut que le système prenne cela en compte. |
+| Contraintes alimentaires            | Il est indispensable que pour une réservation, on puisse enregistrer les contraintes alimentaires, telles que les allergies ou intolérances éventuelles pour un convive particulier.                     |
+| Serveur en charge                   | Quel serveur sera en charge de la table, de sorte à vérifier qu'il y ait suffisamment de personnel pour assurer un service performant pour l'ensemble des clients.                                       |
+| Serveur ayant encodé la réservation | Le nom du serveur ayant encodé la réservation devrait être indiqué.                                                                                                                                      |
+
 ## 4. Fonctionnalités attendues
 
 *Lister les fonctions principales (obligatoires) et secondaires (optionnelles).  
@@ -70,6 +87,8 @@ et les contraintes de temps, budget ou maintenance.*
 ## 6. Données, stockage et intégration
 
 *Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
+
+Le stockage des données se fera dans un premier temps avec l'aide de fichier JSON, puisque c'est un format qui est très répandu et facile à exploiter. Cependant, s'il s'avère que la quantité de données explose rapidement, il ne sera pas à exclure qu'une base de données rudimentaire relationnelle (SQL) sera mise en place de sorte à grandement faciliter le stockage des informations.
 
 ## 7. Livrables et échéances
 

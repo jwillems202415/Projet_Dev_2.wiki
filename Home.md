@@ -81,8 +81,25 @@ Si pertinent, des maquettes peuvent aider.*
 
 ## 5. Contraintes techniques et autres
 
-*Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
-et les contraintes de temps, budget ou maintenance.*
+### Contraintes techniques
+- L’application doit être développée **entièrement en Python (≥ 3.10)**.  
+- L’environnement de développement choisi est **PyCharm**.  
+- Les données seront stockées localement ou à l’aide d’une **base de données** intégrée.  
+- Le programme doit pouvoir fonctionner sur tout ordinateur équipé de **Python sans dépendances externes**.
+
+### Contraintes fonctionnelles
+- Le système doit permettre d’**ajouter, modifier, supprimer et afficher** des réservations.  
+- Les réservations doivent être **sauvegardées automatiquement** dans une base de données.   
+- L’interface doit être **simple d’utilisation** et adaptée à une utilisation locale.
+
+### Contraintes de temps et de budget
+- Le projet doit être **réalisé en 4 à 6 semaines** maximum.  
+- Aucune dépense ne doit être engagée : **tous les outils utilisés doivent être gratuits ou open source**.
+
+### Contraintes de maintenance
+- Le code doit être **bien commenté et organisé** pour faciliter les mises à jour futures.  
+- L’application doit être **portable**, c’est-à-dire exécutable sur tout poste disposant de Python ≥ 3.10.  
+- Les fichiers de configuration et la base de données doivent être **facilement modifiables** sans intervention technique complexe.
 
 ## 6. Données, stockage et intégration
 

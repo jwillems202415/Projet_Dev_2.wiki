@@ -10,6 +10,8 @@ git clone git@github.com:jwillems202415/Projet_Dev_2.wiki.git
 
 *Décrire le client ou l'utilisateur, son activité, le problème à résoudre et l'environnement du projet.*
 
+⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
+
 Chef Gaston Gourmet est le fondateur et chef étoilé du restaurant « La Bonne Fourchette ».
 
 Actuellement, les réservations pour ce restaurant sont gérées avec le téléphone ainsi qu'un carnet en cuir, à l'ancienne. Ce système présente cependant de limites qui impactent le bon fonctionnement du restaurant. Le carnet vieillit, perd des pages, les employés manquent parfois de rigueur et discipline en omettant de noter un nom de famille à un client qui réserve, donc il est déjà arrivé que deux réservations soient faites au même nom pour une seule table ou d'autres accidents de ce genre.
@@ -27,6 +29,8 @@ L’interface est donc conçue pour être **simple, intuitive et adaptée à ses
 ## 3. Périmètre et limites
 
 *Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
+
+⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
 
 Les seuls utilisateurs de ce projet seraient le chef lui-même (donc le client) ainsi que les serveurs de son restaurant, soit toute personne prenant en charge la réservation d'une table par un client.
 
@@ -50,6 +54,8 @@ Le système vise donc à enregistrer les réservations faites pour les tables du
 *Lister les fonctions principales (obligatoires) et secondaires (optionnelles).  
 Pour chaque fonction, décrire brièvement l'utilisateur concerné et le résultat attendu.  
 Si pertinent, des maquettes peuvent aider.*
+
+⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
 
 **Fonctionnalités basiques**
 
@@ -108,6 +114,8 @@ Si pertinent, des maquettes peuvent aider.*
 ## 6. Données, stockage et intégration
 
 *Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
+
+⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
 
 Le stockage des données se fera dans un premier temps avec l'aide de fichier JSON, puisque c'est un format qui est très répandu et facile à exploiter. Cependant, s'il s'avère que la quantité de données explose rapidement, il ne sera pas à exclure qu'une base de données rudimentaire relationnelle (SQL) sera mise en place de sorte à grandement faciliter le stockage des informations.
 

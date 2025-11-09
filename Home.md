@@ -179,6 +179,8 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 
 *Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
 
+*En attente de consultation avec le reste du groupe*
+
 ## 10. Annexes
 
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*

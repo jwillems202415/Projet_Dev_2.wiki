@@ -77,6 +77,8 @@ Si pertinent, des maquettes peuvent aider.*
 
 - Supprimer une réservation ;
 
+- Message de confirmation de réservation ;
+
 - Prise en compte des allergies alimentaires d'un des convives.
 
 **Fonctionnalités avancées**
@@ -87,7 +89,11 @@ Si pertinent, des maquettes peuvent aider.*
 
 - Y a-t-il encore des chaises pour enfants ;
 
-- 
+- Warning pour les clients qui ne sont pas venues a leurs réservations passées ;
+
+- Message pour rappeler les commandes au chef (Si le client demande un plat précis, le chef a besoin d'un rappel 2 jours a l'avance) ;
+
+- Notes du staff sur les habitudes des clients ;
 
 ## 5. Contraintes techniques et autres
 

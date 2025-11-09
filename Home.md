@@ -142,7 +142,7 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 
 ### **Échéances et jalons du projet**
 
-*** En cours d'écriture ***
+* En cours d'écriture *
 
 ## 8. Critères de validation / acceptation
 

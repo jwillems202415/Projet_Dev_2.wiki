@@ -113,7 +113,36 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 
 ## 7. Livrables et échéances
 
-*Lister les livrables attendus (code, documentation, rapport, démo) et les jalons du projet.*
+### **Livrables attendus**
+
+À la fin du projet, plusieurs éléments devront être remis afin d’assurer la bonne compréhension, la maintenance et l’utilisation de l’application :
+
+1. **Code source complet**
+   - Ensemble des fichiers Python du projet.
+   - Structure claire et code commenté pour faciliter la lecture et la maintenance.
+   - Base de données préconfigurée avec quelques exemples de réservations.
+
+2. **Documentation technique**
+   - Explication de la structure du code.
+   - Description des modules, classes et fonctions.
+   - Guide d’installation et d’exécution de l’application sur un autre poste.
+
+3. **Documentation utilisateur**
+   - Manuel d’utilisation simple expliquant les étapes pour utiliser le programme (ajouter, supprimer, modifier, afficher une réservation).
+   - Explications des messages d’erreur possibles.
+
+4. **Rapport de projet**
+   - Présentation du contexte, des objectifs et du déroulement du projet.
+   - Explication des choix techniques (langage, outils, architecture).
+   - Résumé des difficultés rencontrées et des améliorations possibles.
+
+5. **Démonstration fonctionnelle**
+   - Présentation pratique du fonctionnement de l’application.
+   - Tests de toutes les fonctionnalités principales devant l’évaluateur ou le client (chef Gaston).
+
+---
+
+
 
 ## 8. Critères de validation / acceptation
 

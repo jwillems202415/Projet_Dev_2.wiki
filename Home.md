@@ -140,9 +140,9 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
    - Présentation pratique du fonctionnement de l’application.
    - Tests de toutes les fonctionnalités principales devant l’évaluateur ou le client (chef Gaston).
 
----
+### **Échéances et jalons du projet**
 
-
+*** En cours d'écriture ***
 
 ## 8. Critères de validation / acceptation
 

@@ -146,7 +146,7 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 
 | Étape | Description | Durée estimée | Date prévisionnelle |
 |-------|--------------|----------------|----------------------|
-| **Semaine 1** | Analyse du besoin et rédaction du cahier des charges | 5 jours | Dimanche 09/11/2025|
+| **Semaine 1** | Analyse du besoin et rédaction du cahier des charges et diagramme de classe UML | 7 jours | Mardi 11/11/2025|
 | **Semaine 2** | ...............................| ................| … |
 | **Semaine 3** | ...............................| ................| … |
 | **Semaine 4** | ...............................| ................| … |

@@ -144,6 +144,18 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 
 **En cours d'écriture...**
 
+| Étape | Description | Durée estimée | Date prévisionnelle |
+|-------|--------------|----------------|----------------------|
+| **Semaine 1** | Analyse du besoin et rédaction du cahier des charges | 5 jours | Dimanche 09/11/2025|
+| **Semaine 2** | ...............................| ................| … |
+| **Semaine 3** | ...............................| ................| … |
+| **Semaine 4** | ...............................| ................| … |
+| **Semaine 5** | ...............................| ................| … |
+| **Semaine 6** | ...............................| ................| … |
+
+### **Remarque**
+Les dates exactes seront ajustées en fonction de l’avancement du développement. Chaque jalon correspond à une étape de validation du projet avant de passer à la suivante.
+
 ## 8. Critères de validation / acceptation
 
 *Préciser les critères permettant de juger le projet terminé et conforme.  

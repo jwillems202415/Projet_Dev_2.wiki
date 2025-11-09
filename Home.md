@@ -10,7 +10,7 @@ git clone git@github.com:jwillems202415/Projet_Dev_2.wiki.git
 
 *Décrire le client ou l'utilisateur, son activité, le problème à résoudre et l'environnement du projet.*
 
-⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
+> ⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
 
 Chef Gaston Gourmet est le fondateur et chef étoilé du restaurant « La Bonne Fourchette ».
 
@@ -30,7 +30,7 @@ L’interface est donc conçue pour être **simple, intuitive et adaptée à ses
 
 *Préciser ce qui est inclus et exclu du projet, ainsi que les utilisateurs concernés.*
 
-⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
+> ⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
 
 Les seuls utilisateurs de ce projet seraient le chef lui-même (donc le client) ainsi que les serveurs de son restaurant, soit toute personne prenant en charge la réservation d'une table par un client.
 
@@ -55,7 +55,7 @@ Le système vise donc à enregistrer les réservations faites pour les tables du
 Pour chaque fonction, décrire brièvement l'utilisateur concerné et le résultat attendu.  
 Si pertinent, des maquettes peuvent aider.*
 
-⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
+> ⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
 
 **Fonctionnalités basiques**
 
@@ -115,7 +115,7 @@ Si pertinent, des maquettes peuvent aider.*
 
 *Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.*
 
-⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
+> ⛔ AI slop : Cette section n'a pas sollicité d'IA pour sa rédaction
 
 Le stockage des données se fera dans un premier temps avec l'aide de fichier JSON, puisque c'est un format qui est très répandu et facile à exploiter. Cependant, s'il s'avère que la quantité de données explose rapidement, il ne sera pas à exclure qu'une base de données rudimentaire relationnelle (SQL) sera mise en place de sorte à grandement faciliter le stockage des informations.
 

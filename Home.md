@@ -177,7 +177,17 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 
 *Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).*
 
-*En attente de consultation avec le reste du groupe*
+**Ressources disponible**
+
+- Python ;
+
+- VSCode / PyCharm ;
+
+- SupaBase ;
+
+- Librairies Python :
+   - datetime ;
+
 
 ## 10. Annexes
 

@@ -91,8 +91,6 @@ Si pertinent, des maquettes peuvent aider.*
 
 - Warning pour les clients qui ne sont pas venues a leurs réservations passées ;
 
-- Message pour rappeler les commandes au chef (Si le client demande un plat précis, le chef a besoin d'un rappel 2 jours a l'avance) ;
-
 - Notes du staff sur les habitudes des clients ;
 
 ## 5. Contraintes techniques et autres

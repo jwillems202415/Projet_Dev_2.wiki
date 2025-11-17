@@ -194,3 +194,4 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 ## 10. Annexes
 
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
+

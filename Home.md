@@ -20,7 +20,7 @@ Pour résumer, le système actuel laisse aux employés la possibilité de prendr
 
 ## 2. Objectifs du projet
 
-L’application a pour objectif de simplifier la gestion des réservations de tables** dans le restaurant du chef Gaston.  
+L’application a pour objectif de simplifier la gestion des réservations de tables dans le restaurant du chef Gaston.  
 Elle permet de centraliser toutes les informations de réservation (nom du client, date, heure, nombre de personnes) afin d’éviter les oublis, les erreurs ou les doubles réservations.
 
 La cible de l’application est unique : il s’agit du chef Gaston, seul utilisateur du système.  

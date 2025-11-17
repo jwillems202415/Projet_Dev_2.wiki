@@ -20,11 +20,11 @@ Pour résumer, le système actuel laisse aux employés la possibilité de prendr
 
 ## 2. Objectifs du projet
 
-L’application a pour objectif de **simplifier la gestion des réservations de tables** dans le restaurant du **chef Gaston**.  
-Elle permet de **centraliser toutes les informations de réservation** (nom du client, date, heure, nombre de personnes) afin d’éviter les oublis, les erreurs ou les doubles réservations.
+L’application a pour objectif de simplifier la gestion des réservations de tables** dans le restaurant du chef Gaston.  
+Elle permet de centraliser toutes les informations de réservation (nom du client, date, heure, nombre de personnes) afin d’éviter les oublis, les erreurs ou les doubles réservations.
 
-La **cible de l’application** est **unique** : il s’agit du **chef Gaston**, seul utilisateur du système.  
-L’interface est donc conçue pour être **simple, intuitive et adaptée à ses besoins quotidiens**, sans nécessiter de compétences techniques particulières.
+La cible de l’application est unique : il s’agit du chef Gaston, seul utilisateur du système.  
+L’interface est donc conçue pour être simple, intuitive et adaptée à ses besoins quotidiens, sans nécessiter de compétences techniques particulières.
 
 ## 3. Périmètre et limites
 
@@ -96,24 +96,22 @@ Si pertinent, des maquettes peuvent aider.*
 ## 5. Contraintes techniques et autres
 
 ### Contraintes techniques
-- L’application doit être développée **entièrement en Python (≥ 3.10)**.  
-- L’environnement de développement choisi est **PyCharm**.  
-- Les données seront stockées localement ou à l’aide d’une **base de données** intégrée.  
-- Le programme doit pouvoir fonctionner sur tout ordinateur équipé de **Python sans dépendances externes**.
+- L’application doit être développée entièrement en Python (≥ 3.10).    
+- Les données seront stockées à l’aide d’une base de données intégrée.  
+- Le programme doit pouvoir fonctionner sur tout ordinateur équipé de Python sans dépendances externes.
 
-### Contraintes fonctionnelles
-- Le système doit permettre d’**ajouter, modifier, supprimer et afficher** des réservations.  
-- Les réservations doivent être **sauvegardées automatiquement** dans une base de données.   
-- L’interface doit être **simple d’utilisation** et adaptée à une utilisation locale.
+### Contraintes fonctionnelles  
+- Les réservations doivent être sauvegardées automatiquement dans une base de données.   
+- L’interface doit être simple d’utilisation et adaptée à une utilisation locale.
 
 ### Contraintes de temps et de budget
-- Le projet doit être **réalisé en 4 à 6 semaines** maximum.  
-- Aucune dépense ne doit être engagée : **tous les outils utilisés doivent être gratuits ou open source**.
+- Le projet doit être réalisé en 4 à 6 semaines maximum.  
+- Aucune dépense ne doit être engagée : tous les outils utilisés doivent être gratuits ou open source.
 
 ### Contraintes de maintenance
-- Le code doit être **bien commenté et organisé** pour faciliter les mises à jour futures.  
-- L’application doit être **portable**, c’est-à-dire exécutable sur tout poste disposant de Python ≥ 3.10.  
-- Les fichiers de configuration et la base de données doivent être **facilement modifiables** sans intervention technique complexe.
+- Le code doit être bien commenté et organisé pour faciliter les mises à jour futures.  
+- L’application doit être portable, c’est-à-dire exécutable sur tout poste disposant de Python ≥ 3.10.  
+- Les fichiers de configuration et la base de données doivent être facilement modifiables sans intervention technique complexe.
 
 ## 6. Données, stockage et intégration
 
@@ -158,12 +156,12 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 
 | Étape | Description | Durée estimée | Date prévisionnelle |
 |-------|--------------|----------------|----------------------|
-| **Semaine 1** | Analyse du besoin et rédaction du cahier des charges et diagramme de classe UML | 7 jours | Mardi 11/11/2025|
-| **Semaine 2** | ...............................| ................| … |
-| **Semaine 3** | ...............................| ................| … |
-| **Semaine 4** | ...............................| ................| … |
-| **Semaine 5** | ...............................| ................| … |
-| **Semaine 6** | ...............................| ................| … |
+| Semaine 1 | Analyse du besoin et rédaction du cahier des charges et diagramme de classe UML | 7 jours | Mardi 11/11/2025|
+| Semaine 2 | ...............................| ................| … |
+| Semaine 3 | ...............................| ................| … |
+| Semaine 4 | ...............................| ................| … |
+| Semaine 5 | ...............................| ................| … |
+| Semaine 6 | ...............................| ................| … |
 
 ### **Remarque**
 Les dates exactes seront ajustées en fonction de l’avancement du développement. Chaque jalon correspond à une étape de validation du projet avant de passer à la suivante.

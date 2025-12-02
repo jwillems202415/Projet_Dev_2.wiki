@@ -1,5 +1,4 @@
-Nom de l’étudiant
-Nom, prénom à compléter
+Jeremie Nsenda
 
 ## Rédiger un cahier des charges fonctionnel
 1. Séance 1 — Cahier des charges  

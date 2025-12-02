@@ -3,10 +3,10 @@ Pour chacun des points, expliquer ce que vous avez réalisé et compléter de ma
 
 Infos
 Membres du groupe
-Étudiant 1 — Nom à compléter
-Étudiant 2 — Nom à compléter
-Étudiant 3 — Nom à compléter
-Étudiant 4 — Nom à compléter
+Étudiant 1 — Gildas Kockerols
+Étudiant 2 — Jeremie Nsenda
+Étudiant 3 — Maxime Timmermans
+Étudiant 4 — Julien Willems
 Sujet du groupe
 Décrire brièvement le sujet du projet.
 

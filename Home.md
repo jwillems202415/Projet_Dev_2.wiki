@@ -1,14 +1,14 @@
 
 Pour chacun des points, expliquer ce que vous avez réalisé et compléter de manière adéquate.
 
-Infos
-Membres du groupe
-Étudiant 1 — Gildas Kockerols
-Étudiant 2 — Jeremie Nsenda
-Étudiant 3 — Maxime Timmermans
-Étudiant 4 — Julien Willems
-Sujet du groupe
-Décrire brièvement le sujet du projet.
+Infos 
+Membres du groupe  
+Étudiant 1 — Gildas Kockerols  
+Étudiant 2 — Jeremie Nsenda  
+Étudiant 3 — Maxime Timmermans  
+Étudiant 4 — Julien Willems  
+Sujet du groupe : Gestion des réservations
+Décrire brièvement le sujet du projet. 
 
 Validations individuelles
 [Validation Étudiant 1 – Nom](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant1.md)

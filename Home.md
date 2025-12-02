@@ -7,14 +7,14 @@ Membres du groupe
 Étudiant 2 — Jeremie Nsenda  
 Étudiant 3 — Maxime Timmermans  
 Étudiant 4 — Julien Willems  
-Sujet du groupe : Gestion des réservations
-Décrire brièvement le sujet du projet. 
+Sujet du groupe : Gestion des réservations  
+Le projet consiste à développer une application destinée à gérer les réservations de tables dans les restaurants du groupe dirigé par le chef Gaston. Cette application vise à faciliter l’organisation, optimiser l’occupation des tables et améliorer l’expérience des clients en simplifiant le processus de réservation. 
 
-Validations individuelles
-[Validation Étudiant 1 – Nom](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant1.md)
-[Validation Étudiant 2 – Nom](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant2.md)
-[Validation Étudiant 3 – Nom](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant3.md)
-[Validation Étudiant 4 – Nom](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant4.md)
+Validations individuelles  
+[Validation Étudiant 1 – Gildas Kockerols](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant1.md)  
+[Validation Étudiant 2 – Jeremie Nsenda](https://github.com/jwillems202415/Projet_Dev_2/wiki/Validation_Etudiant2)    
+[Validation Étudiant 3 – Maxime Timmermans](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant3.md)  
+[Validation Étudiant 4 – Julien Willems](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant4.md)  
 Projet
 1. Rédiger un cahier des charges fonctionnel
 1.1 Cahier des Charges

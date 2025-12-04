@@ -27,13 +27,13 @@ Le projet consiste à développer une application destinée à gérer les réser
 
 ## Validations individuelles
 
-- [Validation Étudiant 1 – Gildas Kockerols](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant1.md)
+- [Validation Étudiant 1 – Gildas Kockerols](https://github.com/jwillems202415/Projet_Dev_2/wiki/Validation_Etudiant1)
 
 - [Validation Étudiant 2 – Jeremie Nsenda](https://github.com/jwillems202415/Projet_Dev_2/wiki/Validation_Etudiant2)
 
-- [Validation Étudiant 3 – Maxime Timmermans](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant3.md)
+- [Validation Étudiant 3 – Maxime Timmermans](https://github.com/jwillems202415/Projet_Dev_2/wiki/Validation_Etudiant3)
 
-- [Validation Étudiant 4 – Julien Willems](https://github.com/lvdEphec/Projet-Python/wiki/Validation_Etudiant4.md)  
+- [Validation Étudiant 4 – Julien Willems](https://github.com/jwillems202415/Projet_Dev_2/wiki/Validation_Etudiant4)  
 
 ---
 
@@ -45,7 +45,7 @@ Le projet consiste à développer une application destinée à gérer les réser
 
 *Exprime un besoin client de manière claire et précise.*
 
-[Lien vers le cahier des charges](./Cahier_des_charges.md)
+[Lien vers le cahier des charges](https://github.com/jwillems202415/Projet_Dev_2/wiki/Cahier_des_charges)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 
@@ -60,7 +60,7 @@ Le projet consiste à développer une application destinée à gérer les réser
 
 *(++) Les diagrammes UML sont corrects et répondent au besoin.*
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-12-04-11-02-21-image.png)
+<img alt="image" src="https://github.com/user-attachments/assets/d78ceb9f-b2aa-4ae3-8028-6e31dee0ce80" />
 
 #### 2.2 EPIC / User stories
 

@@ -170,8 +170,98 @@ Les dates exactes seront ajustées en fonction de l’avancement du développeme
 *Préciser les critères permettant de juger le projet terminé et conforme.  
 Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins.*
 
-1. Un client appelle et souhaite réserver. Il spécifie qu'il souhaiterait réserver au nom de Bastien Chevillard, pour 3 personnes dont un enfant ayant besoin d'une chaise haute, pour le 15 décembre à 20 heures.
-2. …
+> 🐱 [Le Chat](https://chat.mistral.ai/) a été utilisé pour rédiger ces scénarios ainsi que la plupart de leurs critères de validation.
+
+1. Réservation standard : *« Un client appelle pour réserver une table pour 4 personnes un samedi soir à 20h. »*
+   
+   - [ ] L’application doit permettre d’enregistrer la réservation avec :
+     
+     - Nom du client.
+     - Nombre de personnes (4).
+     - Date et heure (samedi 20h).
+     - Table disponible (capacité ≥ 4).
+
+2. Réservation avec contraintes alimentaires : *« Un client réserve une table pour 2 personnes et indique une allergie aux noix et une préférence végétarienne. »*
+   
+   - [ ] Les contraintes alimentaires doivent être enregistrées et visibles par le personnel.
+   
+   - [ ] Le système doit permettre d’ajouter plusieurs allergies.
+   
+   - [ ] Les contraintes doivent apparaître sur la fiche de détail de la réservation.
+
+3. Réservation pour un événement spécial : « *Un client réserve pour un anniversaire avec 10 personnes et demande une table spécifique (près de la fenêtre) et un menu spécial. »*
+   
+   - [ ] Le type de réservation ("Anniversaire") doit être enregistré.
+   
+   - [ ] Le commentaire ("près de la fenêtre") doit être visible.
+   
+   - [ ] Le système doit vérifier la disponibilité d’une table pour 10 personnes.
+
+4. Annulation de réservation : *« Un client annule sa réservation 24h avant l’heure prévue. »*
+   
+   - [ ] Le système doit permettre d’annuler une réservation existante.
+   
+   - [ ] La table doit être libérée et disponible pour d’autres réservations.
+   
+   - [ ] Le client doit recevoir une confirmation d’annulation.
+
+5. Réservation en heure de pointe : *« Un client tente de réserver une table pour 6 personnes un vendredi soir à 20h, alors que le restaurant est presque complet. »*
+   
+   - [ ] Le système doit indiquer les tables disponibles (ou l’indisponibilité).
+   
+   - [ ] Si aucune table n’est disponible, le système doit proposer des alternatives (ex: 19h ou 21h).
+
+6. Réservation avec enfants : *« Un client réserve une table pour 2 adultes et 3 enfants, et demande un siège bébé. »*
+   
+   - [ ] Le nombre d’enfants doit être enregistré.
+   
+   - [ ] Le commentaire ("siège bébé") doit être visible.
+   
+   - [ ] Le système doit vérifier la capacité totale (2 + 3 = 5 personnes).
+
+7. Réservation par un client habitué : *« Un client habitué (déjà dans la base de données) réserve une table et demande sa table préférée (n°7). »*
+   
+   - [ ] Le système doit reconnaître le client et proposer sa table préférée (n°7).
+   
+   - [ ] Si la table est disponible, elle doit être attribuée automatiquement.
+
+8. Réservation en double : *« Un employé essaie d’enregistrer une réservation pour une table déjà réservée à la même heure. »*
+   
+   - [ ] Le système doit détecter le conflit et afficher un message d’erreur.
+   
+   - [ ] La réservation ne doit pas être enregistrée.
+
+9. Réservation sans contraintes : *« Le système doit permettre une réservation "minimale" (sans allergies, commentaires, etc.). »*
+   
+   - [ ] Le système doit permettre une réservation "minimale" (sans allergies, commentaires, etc.).
+   
+   - [ ] La réservation doit être enregistrée correctement.
+
+10. Réservation avec heure invalide : *« Un client tente de réserver une table à 23h, alors que le restaurant ferme à 22h30. »*
+    
+    - [ ] Le système doit refuser la réservation et afficher un message clair.
+    
+    - [ ] Les horaires d’ouverture doivent être vérifiés automatiquement.
+
+11. Réservation pour un groupe important : *« Un client réserve pour un groupe de 15 personnes et demande une configuration spéciale (tables regroupées). »*
+    
+    - [ ] Le système doit vérifier la capacité totale du restaurant.
+    
+    - [ ] Si possible, le système doit proposer une configuration de tables adaptée.
+
+12. Réservation avec modification : « Un client modifie sa réservation (changement d’heure ou de nombre de personnes). »
+    
+    - [ ] Le système doit permettre de modifier une réservation existante.
+    
+    - [ ] Les modifications doivent être enregistrées et confirmées.
+
+13. Réservation sans client : *« Un employé oublie d’enregistrer le nom du client. »*
+    
+    - [ ] Le système doit exiger un nom de client pour valider la réservation.
+    
+    - [ ] Un message d’erreur doit s’afficher si le champ est vide.
+
+14. 
 
 ## 9. Ressources et responsabilités
 

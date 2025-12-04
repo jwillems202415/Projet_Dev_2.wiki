@@ -96,19 +96,23 @@ Si pertinent, des maquettes peuvent aider.*
 ## 5. Contraintes techniques et autres
 
 ### Contraintes techniques
+
 - L’application doit être développée entièrement en Python (≥ 3.10).    
 - Les données seront stockées à l’aide d’une base de données intégrée.  
 - Le programme doit pouvoir fonctionner sur tout ordinateur équipé de Python sans dépendances externes.
 
-### Contraintes fonctionnelles  
+### Contraintes fonctionnelles
+
 - Les réservations doivent être sauvegardées automatiquement dans une base de données.   
 - L’interface doit être simple d’utilisation et adaptée à une utilisation locale.
 
 ### Contraintes de temps et de budget
+
 - Le projet doit être réalisé en 4 à 6 semaines maximum.  
 - Aucune dépense ne doit être engagée : tous les outils utilisés doivent être gratuits ou open source.
 
 ### Contraintes de maintenance
+
 - Le code doit être bien commenté et organisé pour faciliter les mises à jour futures.  
 - L’application doit être portable, c’est-à-dire exécutable sur tout poste disposant de Python ≥ 3.10.  
 - Les fichiers de configuration et la base de données doivent être facilement modifiables sans intervention technique complexe.
@@ -128,25 +132,30 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 À la fin du projet, plusieurs éléments devront être remis afin d’assurer la bonne compréhension, la maintenance et l’utilisation de l’application :
 
 1. **Code source complet**
+   
    - Ensemble des fichiers Python du projet.
    - Structure claire et code commenté pour faciliter la lecture et la maintenance.
    - Base de données préconfigurée avec quelques exemples de réservations.
 
 2. **Documentation technique**
+   
    - Explication de la structure du code.
    - Description des modules, classes et fonctions.
    - Guide d’installation et d’exécution de l’application sur un autre poste.
 
 3. **Documentation utilisateur**
+   
    - Manuel d’utilisation simple expliquant les étapes pour utiliser le programme (ajouter, supprimer, modifier, afficher une réservation).
    - Explications des messages d’erreur possibles.
 
 4. **Rapport de projet**
+   
    - Présentation du contexte, des objectifs et du déroulement du projet.
    - Explication des choix techniques (langage, outils, architecture).
    - Résumé des difficultés rencontrées et des améliorations possibles.
 
 5. **Démonstration fonctionnelle**
+   
    - Présentation pratique du fonctionnement de l’application.
    - Tests de toutes les fonctionnalités principales devant l’évaluateur ou le client (chef Gaston).
 
@@ -154,16 +163,17 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 
 **En cours d'écriture...**
 
-| Étape | Description | Durée estimée | Date prévisionnelle |
-|-------|--------------|----------------|----------------------|
-| Semaine 1 | Analyse du besoin et rédaction du cahier des charges et diagramme de classe UML | 7 jours | Mardi 11/11/2025|
-| Semaine 2 | ...............................| ................| … |
-| Semaine 3 | ...............................| ................| … |
-| Semaine 4 | ...............................| ................| … |
-| Semaine 5 | ...............................| ................| … |
-| Semaine 6 | ...............................| ................| … |
+| Étape     | Description                                                                     | Durée estimée    | Date prévisionnelle |
+| --------- | ------------------------------------------------------------------------------- | ---------------- | ------------------- |
+| Semaine 1 | Analyse du besoin et rédaction du cahier des charges et diagramme de classe UML | 7 jours          | Mardi 11/11/2025    |
+| Semaine 2 | ...............................                                                 | ................ | …                   |
+| Semaine 3 | ...............................                                                 | ................ | …                   |
+| Semaine 4 | ...............................                                                 | ................ | …                   |
+| Semaine 5 | ...............................                                                 | ................ | …                   |
+| Semaine 6 | ...............................                                                 | ................ | …                   |
 
 ### **Remarque**
+
 Les dates exactes seront ajustées en fonction de l’avancement du développement. Chaque jalon correspond à une étape de validation du projet avant de passer à la suivante.
 
 ## 8. Critères de validation / acceptation
@@ -186,10 +196,9 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 - Draw.io ;
 
 - Librairies Python :
-   - datetime ;
-
+  
+  - datetime ;
 
 ## 10. Annexes
 
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
-

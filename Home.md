@@ -43,8 +43,9 @@ Le projet consiste à développer une application destinée à gérer les réser
 
 #### 1.1 Cahier des Charges
 
-*Exprime un besoin client de manière claire et précise.*
-
+Le client veut un outil lui permettant de rédiger et gérer les réservations de tables dans son restaurant. L'outil doit être efficace 
+et simple d'utilisation.
+ 
 [Lien vers le cahier des charges](https://github.com/jwillems202415/Projet_Dev_2/wiki/Cahier_des_charges)
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
@@ -58,9 +59,7 @@ Le projet consiste à développer une application destinée à gérer les réser
 
 #### 2.1 Diagrammes de classes
 
-*(++) Les diagrammes UML sont corrects et répondent au besoin.*
-
-<img alt="image" src="https://github.com/user-attachments/assets/d78ceb9f-b2aa-4ae3-8028-6e31dee0ce80" />
+<img width="1214" height="673" alt="Dev II UML V3 drawio" src="https://github.com/user-attachments/assets/48fd3e4e-7bc8-4d22-bc39-d2e8d3503e25" />
 
 #### 2.2 EPIC / User stories
 

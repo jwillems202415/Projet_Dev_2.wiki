@@ -150,20 +150,13 @@ Le stockage des données se fera dans un premier temps avec l'aide de fichier JS
 
 ### **Échéances et jalons du projet**
 
-**En cours d'écriture...**
-
-| Étape     | Description                                                                     | Durée estimée    | Date prévisionnelle |
-| --------- | ------------------------------------------------------------------------------- | ---------------- | ------------------- |
-| Semaine 1 | Analyse du besoin et rédaction du cahier des charges et diagramme de classe UML | 7 jours          | Mardi 11/11/2025    |
-| Semaine 2 | ...............................                                                 | ................ | …                   |
-| Semaine 3 | ...............................                                                 | ................ | …                   |
-| Semaine 4 | ...............................                                                 | ................ | …                   |
-| Semaine 5 | ...............................                                                 | ................ | …                   |
-| Semaine 6 | ...............................                                                 | ................ | …                   |
-
-### **Remarque**
-
-Les dates exactes seront ajustées en fonction de l’avancement du développement. Chaque jalon correspond à une étape de validation du projet avant de passer à la suivante.
+| Étape     | Description                                                                     | 
+| --------- | ------------------------------------------------------------------------------- | 
+| Semaine 1 | Analyse du besoin et rédaction du cahier des charges et diagramme de classe UML | 
+| Semaine 2 | Concevoir et modéliser une solution informatique sur base d'un CdC              | 
+| Semaine 3 | Implémenter le projet avec développement applicatif OO                          | 
+| Semaine 4 | Valider son code                                                                | 
+| Semaine 5 | Mettre en production et maintenir son code                                      |  
 
 ## 8. Critères de validation / acceptation
 

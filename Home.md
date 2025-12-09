@@ -59,7 +59,7 @@ et simple d'utilisation.
 
 #### 2.1 Diagrammes de classes
 
-<img width="1214" height="673" alt="Dev II UML V3 drawio" src="https://github.com/user-attachments/assets/48fd3e4e-7bc8-4d22-bc39-d2e8d3503e25" />
+<img alt="Dev II UML V3 drawio" src="https://github.com/user-attachments/assets/48fd3e4e-7bc8-4d22-bc39-d2e8d3503e25" />
 
 #### 2.2 EPIC / User stories
 

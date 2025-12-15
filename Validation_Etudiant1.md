@@ -4,7 +4,7 @@
 
 ## Nom de l’étudiant
 
-*Nom, prénom à compléter*
+Kockerols Gildas
 
 ---
 

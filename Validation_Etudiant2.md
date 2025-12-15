@@ -14,22 +14,32 @@ Jeremie Nsenda
 
 3. Séance 1 — Base OO  
    Principes orienté-objet : définir, instancier et utiliser.
-   → Ajouter le lien GitHub correspondant.
+   
+<img width="1006" height="852" alt="image" src="https://github.com/user-attachments/assets/5d1cb891-a176-40c3-801d-8bba881f8fb5" />
+
+
 
 4. Séance 2 — @property    
    @property : utilisation des getters et setters.
-   → Ajouter le lien GitHub correspondant.
+   
+<img width="1107" height="320" alt="image" src="https://github.com/user-attachments/assets/8082dab1-af53-4d65-9fe9-d7ed72bf95d9" />
+
+
 
 5. Séance 2 — Containers 
    Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-   → Ajouter le lien GitHub correspondant.
+   
+<img width="826" height="429" alt="image" src="https://github.com/user-attachments/assets/6c38bfea-a34c-46ed-87f2-65965b3c4404" />
+
 
 6. Séance 2 — Exception  
    Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-   → Ajouter le lien GitHub correspondant.
+<img width="854" height="363" alt="image" src="https://github.com/user-attachments/assets/2ecd3df9-3f02-4605-8244-d836b4270ea8" />
 
 7. Séance 2 — Avancé  
    Utilisation d’au moins trois fonctionnalités parmi :
+<img width="854" height="363" alt="image" src="https://github.com/user-attachments/assets/2ecd3df9-3f02-4605-8244-d836b4270ea8" />
+
 
 expressions régulières
 filtres et maps

@@ -78,8 +78,7 @@ Tout au long du projet, j’ai suivi son avancement et échangé régulièrement
 J’ai travaillé sur quelques points précis, notamment l’encodage d’une réservation, la gestion de son annulation et certains détails liés aux informations de réservation. J’ai testé ces éléments et fait quelques ajustements pour que tout fonctionne correctement.
 
 ### 10. Séance 3 — Git
-
-*Expliquer votre usage de Git :*  
+ 
 J’ai utilisé Git en travaillant sur ma propre branche, sur laquelle j’ai ajouté mes modifications via plusieurs commits. Git m’a permis de suivre l’évolution du projet et de collaborer efficacement avec l’équipe.
 
 ---

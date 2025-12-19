@@ -12,9 +12,7 @@
 
 ### 1. Séance 1 — Cahier des charges
 
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
-*Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
+Lors de la première séance, j’ai été présent lors des discussions autour du cahier des charges. J’ai suivi la définition des fonctionnalités principales du projet et des règles de base liées aux réservations (horaires, tables, informations à enregistrer). J’ai donné quelques avis et posé des questions afin de mieux comprendre les choix faits en groupe.
 
 ---
 
@@ -22,8 +20,7 @@
 
 ### 2. Séance 1 — Diagramme UML
 
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
+La réalisation du diagramme UML a principalement été prise en charge par Jérémie. De mon côté, j’ai suivi sa conception et pris part aux échanges sur la structure générale du projet. J’ai aidé à vérifier que les classes définies correspondaient bien aux besoins exprimés dans le cahier des charges.
 
 ---
 
@@ -31,22 +28,22 @@
 
 ### 3. Séance 1 — Base OO
 
-*Principes orienté-objet : définir, instancier et utiliser.*  
+J’ai travaillé avec l’équipe sur la compréhension des bases de la programmation orientée objet. J’ai analysé le code et observé le fonctionnement des objets dans l’application.  
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 4. Séance 2 — @property
-
-*@property : utilisation des getters et setters.*  
+ 
+J’ai suivi l’utilisation des getters et setters dans le projet et compris leur rôle dans la validation et la protection des données. J’ai également testé leur comportement sur certains attributs. 
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 5. Séance 2 — Containers
 
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
+J’ai observé et compris l’utilisation des différentes structures de données, comme les listes et les dictionnaires, pour gérer les réservations et les tables du restaurant.  
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 6. Séance 2 — Exception
 
-*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
+J’ai pris part à la compréhension des exceptions utilisées dans le projet et vérifié le comportement du programme lorsqu’une règle n’est pas respectée (date invalide, table inexistante, etc...).
 *→ Ajouter le lien GitHub correspondant.*
 
 ### 7. Séance 2 — Avancé
@@ -74,22 +71,17 @@
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
-### 9. Séance 3 — Participation
+### 9. Séance 3 — Participation 
 
-*Expliquer votre apport dans le projet :*  
+Tout au long du projet, j’ai suivi son avancement et échangé régulièrement avec les autres membres de l’équipe afin de comprendre les choix effectués et le fonctionnement général du système de réservation.
 
-- *en pratique*  
-- *dans l’organisation*
+J’ai travaillé sur quelques points précis, notamment l’encodage d’une réservation, la gestion de son annulation et certains détails liés aux informations de réservation. J’ai testé ces éléments et fait quelques ajustements pour que tout fonctionne correctement.
 
 ### 10. Séance 3 — Git
 
 *Expliquer votre usage de Git :*  
 
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
-
+J’ai utilisé Git en travaillant sur ma propre branche, sur laquelle j’ai ajouté mes modifications via plusieurs commits. Git m’a permis de suivre l’évolution du projet et de collaborer efficacement avec l’équipe.
 ---
 
 ## Bonus

@@ -81,7 +81,7 @@ J’ai travaillé sur quelques points précis, notamment l’encodage d’une r�
 
 *Expliquer votre usage de Git :*  
 
-### J’ai utilisé Git en travaillant sur ma propre branche, sur laquelle j’ai ajouté mes modifications via plusieurs commits. Git m’a permis de suivre l’évolution du projet et de collaborer efficacement avec l’équipe.
+J’ai utilisé Git en travaillant sur ma propre branche, sur laquelle j’ai ajouté mes modifications via plusieurs commits. Git m’a permis de suivre l’évolution du projet et de collaborer efficacement avec l’équipe.
 ---
 
 ## Bonus

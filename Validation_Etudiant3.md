@@ -30,21 +30,29 @@ La réalisation du diagramme UML a principalement été prise en charge par Jér
 
 J’ai travaillé avec l’équipe sur la compréhension des bases de la programmation orientée objet. J’ai analysé le code et observé le fonctionnement des objets dans l’application.  
 *→ Ajouter le lien GitHub correspondant.*
+<img width="555" height="417" alt="image" src="https://github.com/user-attachments/assets/51782723-6f10-4498-a218-033ffaabb203" />
+
 
 ### 4. Séance 2 — @property
  
 J’ai suivi l’utilisation des getters et setters dans le projet et compris leur rôle dans la validation et la protection des données. J’ai également testé leur comportement sur certains attributs. 
 *→ Ajouter le lien GitHub correspondant.*
+<img width="437" height="110" alt="image" src="https://github.com/user-attachments/assets/8e522cfa-b4e3-4598-8f8b-4fb6fb9333dd" />
+
 
 ### 5. Séance 2 — Containers
 
 J’ai observé et compris l’utilisation des différentes structures de données, comme les listes et les dictionnaires, pour gérer les réservations et les tables du restaurant.  
 *→ Ajouter le lien GitHub correspondant.*
+<img width="685" height="80" alt="image" src="https://github.com/user-attachments/assets/45d0e333-12c0-43f6-9abf-356fc777f3f1" />
+
 
 ### 6. Séance 2 — Exception
 
 J’ai pris part à la compréhension des exceptions utilisées dans le projet et vérifié le comportement du programme lorsqu’une règle n’est pas respectée (date invalide, table inexistante, etc...).
 *→ Ajouter le lien GitHub correspondant.*
+<img width="652" height="73" alt="image" src="https://github.com/user-attachments/assets/ed06317a-f8c2-4d5d-a05d-a41d02647e4f" />
+
 
 ### 7. Séance 2 — Avancé
 

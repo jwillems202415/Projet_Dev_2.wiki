@@ -50,7 +50,9 @@ J’ai pris part à la compréhension des exceptions utilisées dans le projet e
 
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 
-- *expressions régulières*  
+- *expressions régulières* 
+<img width="989" height="226" alt="image" src="https://github.com/user-attachments/assets/5bd7f6bc-b82e-4c57-b868-58b93c621556" />
+ 
 - *filtres et maps*  
 - *fonctions lambda*  
 - *générateurs (hors property)*  

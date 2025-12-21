@@ -14,31 +14,32 @@ Jeremie Nsenda
 
 3. Séance 1 — Base OO  
    Principes orienté-objet : définir, instancier et utiliser.
-   
-<img width="1006" height="852" alt="image" src="https://github.com/user-attachments/assets/5d1cb891-a176-40c3-801d-8bba881f8fb5" />
+   definition de la class 
+   https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/horaire.py#L3
+   https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/horaire.py#L64
 
 
 
 4. Séance 2 — @property    
    @property : utilisation des getters et setters.
-   
-<img width="1107" height="320" alt="image" src="https://github.com/user-attachments/assets/8082dab1-af53-4d65-9fe9-d7ed72bf95d9" />
+   https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/horaire.py#L43
+   https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/horaire.py#L46C1-L47C5
 
 
 
 5. Séance 2 — Containers 
    Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-   
-<img width="826" height="429" alt="image" src="https://github.com/user-attachments/assets/6c38bfea-a34c-46ed-87f2-65965b3c4404" />
+   https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/restaurant.py#L87
+
 
 
 6. Séance 2 — Exception  
    Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-<img width="854" height="363" alt="image" src="https://github.com/user-attachments/assets/2ecd3df9-3f02-4605-8244-d836b4270ea8" />
+   
 
 7. Séance 2 — Avancé  
    Utilisation d’au moins trois fonctionnalités parmi :
-<img width="854" height="363" alt="image" src="https://github.com/user-attachments/assets/2ecd3df9-3f02-4605-8244-d836b4270ea8" />
+   https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/horaire.py#L20
 
 
 expressions régulières
@@ -53,21 +54,21 @@ décorateurs
 8. Séance 3 — Spécifications et tests unitaires  
    Deux spécifications bien rédigées.
    Deux tests unitaires pertinents.
-   → Ajouter le lien GitHub correspondant.
+   https://github.com/jwillems202415/Projet_Dev_2/blob/jeremie/modif/libs/test_client.py
+   https://github.com/jwillems202415/Projet_Dev_2/blob/jeremie/modif/libs/test_restaurant.py
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 9. Séance 3 — Participation  
    Expliquer votre apport dans le projet :  
-
-en pratique  
-dans l’organisation  
+   Dans ce projet je me suis occuper du diagramme des classes, mais aussi de la definition des principaux classe.
+  
 10. Séance 3 — Git   
 Expliquer votre usage de Git :  
 
-format de noms de commits  
-nombre de commits  
-utilisation de branches  
+format de noms de commits : le nom le plus explicite que possible 
+nombre de commits : 3 
+utilisation de branches : une seul branche 
 autres éléments pertinents   
 Bonus  
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:  

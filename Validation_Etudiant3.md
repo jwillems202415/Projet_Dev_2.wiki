@@ -54,7 +54,9 @@ J’ai pris part à la compréhension des exceptions utilisées dans le projet e
 <img width="989" height="226" alt="image" src="https://github.com/user-attachments/assets/5bd7f6bc-b82e-4c57-b868-58b93c621556" />
  
 - *filtres et maps*  
-- *fonctions lambda*  
+- *fonctions lambda*
+<img width="572" height="198" alt="image" src="https://github.com/user-attachments/assets/5115d819-6658-4ef0-b4dd-7067c3fa5b55" />
+  
 - *générateurs (hors property)*  
 - *décorateurs*  
   *→ Ajouter trois liens GitHub correspondant.*

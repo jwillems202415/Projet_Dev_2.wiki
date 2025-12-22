@@ -48,23 +48,47 @@ J'ai quelques fois émis des commentaires sur une classe qui posait potentiellem
 
 ### 3. Séance 1 — Base OO
 
-> Principes orienté-objet : définir, instancier et utiliser.  
+> Principes orienté-objet : définir, instancier et utiliser.
 > → Ajouter le lien GitHub correspondant.
+
+<u>Définition</u> : [Projet_Dev_2/libs/restaurant.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/libs/restaurant.py#L7)
+
+Veuillez s'il vous plaît noter que cette classe, ainsi que la plupart des autres, avait été initialement créée par Gildas puis fortement retravaillée par Jeremie, qui a défini la grande majorité de son contenu. Je ne m'approprie pas la définition de cette dernière, bien que je comprenne celle-ci.
+
+<u>Instanciation</u> :
+
+- [Projet_Dev_2/main.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/main.py#L42)
+
+- [Projet_Dev_2/actions.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/actions.py#L187) (encore mieux que le premier)
+
+<u>Utilisation</u> : C'est assez compliqué de juste montrer un point dans du code mais en gros la variable `bonne_fourchette`, instance de la [classe *Restaurant*](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/libs/restaurant.py) est [initialisée](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/main.py#L42), puis elle est utilisée dans un [dictionnaire chargé de « gérer » les commandes entrées](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/main.py#L44) pour invoquer des fonctions qui y sont liées, stockées dans le fichier [*actions.py*](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/actions.py). Ces dernières vont ensuite utiliser les différents méthodes de la classe *Restaurant*, comme par exemple [ici](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/actions.py#L202).
 
 ### 4. Séance 2 — @property
 
-> @property :utilisation des getters et setters.  
+> @property :utilisation des getters et setters.
 > → Ajouter le lien GitHub correspondant.
+
+Un <u>getter</u> de la classe *Reservation* : [Projet_Dev_2/libs/reservation.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/libs/reservation.py#L76)
+
+Un <u>setter</u> de la classe *Reservation* : [Projet_Dev_2/libs/reservation.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/libs/reservation.py#L81)
+
+Veuillez une nouvelle fois prendre connaissance du fait que ces deux éléments référencés ont été réalisés par Jeremie. Je comprends ce que font ces deux éléments (le getter permet de renvoyer la valeur d'un attribut d'une instance de la classe *Reservation* tandis que le setter permet sa modification) et ne m'approprie pas leur définition dans notre code.
 
 ### 5. Séance 2 — Containers
 
-> Structures de données en Python (listes, dictionnaires, ensembles, tuples…).  
+> Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 > → Ajouter le lien GitHub correspondant.
+
+Un <u>dictionnaire</u>, celui qui s'occupe d'associer des commandes entrées à des fonctions : [Projet_Dev_2/main.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/main.py#L44)
+
+Une <u>liste</u> : [Projet_Dev_2/actions.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/actions.py#L99)
 
 ### 6. Séance 2 — Exception
 
-> Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.  
+> Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
 > → Ajouter le lien GitHub correspondant.
+
+Une ancienne exception que j'avais définie qui n'est plus existante dans les récentes versions du projet car ce qu'elle était chargée de détecter est à présent dans la classe Restaurant : [Reworked the app. · jwillems202415/Projet_Dev_2@dc98a83 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/commit/dc98a83398acf91e1ba7644bbf9b31522d2687d2#diff-b10564ab7d2c520cdd0243874879fb0a782862c3c902ab535faabe57d5a505e1L10-R57)
 
 ### 7. Séance 2 — Avancé
 
@@ -82,6 +106,8 @@ J'ai quelques fois émis des commentaires sur une classe qui posait potentiellem
 > 
 > → Ajouter trois liens GitHub correspondant.
 
+Une <u>fonction lambda</u> : [Projet_Dev_2/main.py at 95c10ac5bd6d18be32194096cf6fabdd62f35e43 · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/95c10ac5bd6d18be32194096cf6fabdd62f35e43/main.py#L46)
+
 ---
 
 ## Valider le code produit
@@ -93,6 +119,8 @@ J'ai quelques fois émis des commentaires sur une classe qui posait potentiellem
 > - Deux tests unitaires pertinents.
 > 
 > → Ajouter le lien GitHub correspondant.
+
+<u>Tests unitaires</u> sur la fonction action_add (pertinent car systématiquement entrer des valeurs manuellement est pénible) : [Projet_Dev_2/test_actions.py at 1bd452419fec75dece11a2ece5b4b77fcd57ea8f · jwillems202415/Projet_Dev_2 · GitHub](https://github.com/jwillems202415/Projet_Dev_2/blob/1bd452419fec75dece11a2ece5b4b77fcd57ea8f/test_actions.py#L88)
 
 ---
 

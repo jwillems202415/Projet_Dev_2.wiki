@@ -29,32 +29,28 @@ La réalisation du diagramme UML a principalement été prise en charge par Jér
 ### 3. Séance 1 — Base OO
 
 J’ai travaillé avec l’équipe sur la compréhension des bases de la programmation orientée objet. J’ai analysé le code et observé le fonctionnement des objets dans l’application.  
-*→ Ajouter le lien GitHub correspondant.*
-<img width="555" height="417" alt="image" src="https://github.com/user-attachments/assets/51782723-6f10-4498-a218-033ffaabb203" />
+
 https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/client.py#L13
 
 
 ### 4. Séance 2 — @property
  
 J’ai suivi l’utilisation des getters et setters dans le projet et compris leur rôle dans la validation et la protection des données. J’ai également testé leur comportement sur certains attributs. 
-*→ Ajouter le lien GitHub correspondant.*
-<img width="437" height="110" alt="image" src="https://github.com/user-attachments/assets/8e522cfa-b4e3-4598-8f8b-4fb6fb9333dd" />
+
 https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/client.py#L31
 
 
 ### 5. Séance 2 — Containers
 
 J’ai observé et compris l’utilisation des différentes structures de données, comme les listes et les dictionnaires, pour gérer les réservations et les tables du restaurant.  
-*→ Ajouter le lien GitHub correspondant.*
-<img width="685" height="80" alt="image" src="https://github.com/user-attachments/assets/45d0e333-12c0-43f6-9abf-356fc777f3f1" />
+
 https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/actions.py#L69
 
 
 ### 6. Séance 2 — Exception
 
 J’ai pris part à la compréhension des exceptions utilisées dans le projet et vérifié le comportement du programme lorsqu’une règle n’est pas respectée (date invalide, table inexistante, etc...).
-*→ Ajouter le lien GitHub correspondant.*
-<img width="652" height="73" alt="image" src="https://github.com/user-attachments/assets/ed06317a-f8c2-4d5d-a05d-a41d02647e4f" />
+
 https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/actions.py#L27
 
 
@@ -63,12 +59,12 @@ https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 
 - *expressions régulières* 
-<img width="989" height="226" alt="image" src="https://github.com/user-attachments/assets/5bd7f6bc-b82e-4c57-b868-58b93c621556" />
+
 https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/actions.py#L55
  
 - *filtres et maps*  
 - *fonctions lambda*
-<img width="572" height="198" alt="image" src="https://github.com/user-attachments/assets/5115d819-6658-4ef0-b4dd-7067c3fa5b55" />
+
 https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/main.py#L49
   
 - *générateurs (hors property)*  

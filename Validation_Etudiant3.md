@@ -31,6 +31,7 @@ La réalisation du diagramme UML a principalement été prise en charge par Jér
 J’ai travaillé avec l’équipe sur la compréhension des bases de la programmation orientée objet. J’ai analysé le code et observé le fonctionnement des objets dans l’application.  
 *→ Ajouter le lien GitHub correspondant.*
 <img width="555" height="417" alt="image" src="https://github.com/user-attachments/assets/51782723-6f10-4498-a218-033ffaabb203" />
+https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/libs/client.py#L13
 
 
 ### 4. Séance 2 — @property
@@ -46,6 +47,7 @@ https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927
 J’ai observé et compris l’utilisation des différentes structures de données, comme les listes et les dictionnaires, pour gérer les réservations et les tables du restaurant.  
 *→ Ajouter le lien GitHub correspondant.*
 <img width="685" height="80" alt="image" src="https://github.com/user-attachments/assets/45d0e333-12c0-43f6-9abf-356fc777f3f1" />
+https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/actions.py#L69
 
 
 ### 6. Séance 2 — Exception
@@ -62,6 +64,7 @@ https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927
 
 - *expressions régulières* 
 <img width="989" height="226" alt="image" src="https://github.com/user-attachments/assets/5bd7f6bc-b82e-4c57-b868-58b93c621556" />
+https://github.com/jwillems202415/Projet_Dev_2/blob/2e2092c1d2d234f5db3398091927b719ca401450/actions.py#L55
  
 - *filtres et maps*  
 - *fonctions lambda*
